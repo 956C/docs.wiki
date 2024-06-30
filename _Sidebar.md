@@ -6,7 +6,7 @@
 6.  [Monetization](https://github.com/956C/docs/wiki/6.-Monetization)
 7.  [Interaction](https://github.com/956C/docs/wiki/7.-Interaction)
 8.  [Blogspace](https://github.com/956C/docs/wiki/8.-Blogspace)
-9.  Clients
+9.  [Clients](https://github.com/956C/docs/wiki/9.-Clients)
 10. Services
 11. Verfication
 12. Composability
