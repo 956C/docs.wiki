@@ -4,7 +4,7 @@
 4.  [Storage](https://github.com/956C/docs/wiki/4.-Storage)
 5.  [Distribution](https://github.com/956C/docs/wiki/5.-Distribution)
 6.  [Monetization](https://github.com/956C/docs/wiki/6.-Monetization)
-7.  Interaction
+7.  [Interaction](https://github.com/956C/docs/wiki/7.-Interaction)
 8.  Blogspace
 9.  Clients
 10. Services
