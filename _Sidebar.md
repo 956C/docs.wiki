@@ -1,5 +1,5 @@
 1.  Intro
-2.  Identity & Access (IAM)
+2.  [Identity & Access (IAM)](https://github.com/956C/docs/wiki/2.-Identity-&-Access-(IAM))
 3.  Creation
 4.  Storage
 5.  Distribution
