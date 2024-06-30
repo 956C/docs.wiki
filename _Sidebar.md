@@ -1,0 +1,12 @@
+1.  Intro
+2.  Identity & Access (IAM)
+3.  Creation
+4.  Storage
+5.  Distribution
+6.  Monetization
+7.  Interaction
+8.  Blogspace
+9.  Clients
+10. Services
+11. Verfication
+12. Composability
