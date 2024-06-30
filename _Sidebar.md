@@ -1,4 +1,4 @@
-1.  Intro
+1.  [Intro](https://github.com/956C/docs/wiki/1.-Intro)
 2.  [Identity & Access (IAM)](https://github.com/956C/docs/wiki/2.-Identity-&-Access-(IAM))
 3.  Creation
 4.  Storage
