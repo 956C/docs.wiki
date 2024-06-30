@@ -1,6 +1,6 @@
 1.  [Intro](https://github.com/956C/docs/wiki/1.-Intro)
 2.  [Identity & Access (IAM)](https://github.com/956C/docs/wiki/2.-Identity-&-Access-(IAM))
-3.  Creation
+3.  [Creation](https://github.com/956C/docs/wiki/3.-Creation)
 4.  [Storage](https://github.com/956C/docs/wiki/4.-Storage)
 5.  Distribution
 6.  Monetization
