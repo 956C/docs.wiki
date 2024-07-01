@@ -9,4 +9,4 @@
 9.  [Clients](https://github.com/956C/docs/wiki/9.-Clients)
 10. [Services](https://github.com/956C/docs/wiki/10.-Services)
 11. [Verification](https://github.com/956C/docs/wiki/11.-Verification)
-12. Composability
+12. [Integration](https://github.com/956C/docs/wiki/12.-Integration)
