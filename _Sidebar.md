@@ -8,5 +8,5 @@
 8.  [Blogspace](https://github.com/956C/docs/wiki/8.-Blogspace)
 9.  [Clients](https://github.com/956C/docs/wiki/9.-Clients)
 10. [Services](https://github.com/956C/docs/wiki/10.-Services)
-11. Verfication
+11. [Verification](https://github.com/956C/docs/wiki/11.-Verification)
 12. Composability
