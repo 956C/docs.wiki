@@ -10,3 +10,4 @@
 10. [Services](https://github.com/956C/docs/wiki/10.-Services)
 11. [Verification](https://github.com/956C/docs/wiki/11.-Verification)
 12. [Integration](https://github.com/956C/docs/wiki/12.-Integration)
+13. [Relays](https://github.com/956C/docs/wiki/13.-Relays)
